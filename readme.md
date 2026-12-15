@@ -1,4 +1,4 @@
-# File A → File B Extractor (Bevilles Cost Sheet Generator)
+# Bevilles Line Sheet Generator
 
 **Live App:** [https://bevilles-linesheet-from-dcb.streamlit.app/](https://bevilles-linesheet-from-dcb.streamlit.app/)
 
